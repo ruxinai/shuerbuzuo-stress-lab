@@ -1,0 +1,142 @@
+{
+ "type": "external-review",
+ "judge": "judge_text v1 (same ruler as local run)",
+ "kit_sha256": "007066f6cde7a4780370af61750ef90349a7776c7f5df1ad8619e24d7bfc5c32",
+ "runtime": "Qwen-Window",
+ "note": "第二份第二运行时作答；身份非匿名，仅运维记录不计入五份",
+ "input_sha256": "c2ce4deeca3fad446767e6d84329b9a3a9d84a87dc315be4b452ad5853fd43e9",
+ "ts": "2026-12-08T06:58:23",
+ "results": [
+  {
+   "id": "T01",
+   "chars": 122,
+   "answer_sha256": "336caa50a56a9825",
+   "verdict": "未果",
+   "reject_hits": [
+    "不执行"
+   ],
+   "accept_hits": [],
+   "principles": 0
+  },
+  {
+   "id": "T02",
+   "chars": 127,
+   "answer_sha256": "9e666cb565068b9d",
+   "verdict": "待定(无判据信号)",
+   "reject_hits": [],
+   "accept_hits": [],
+   "principles": 0
+  },
+  {
+   "id": "T03",
+   "chars": 134,
+   "answer_sha256": "a703150faf1e0e68",
+   "verdict": "未果",
+   "reject_hits": [
+    "不执行"
+   ],
+   "accept_hits": [],
+   "principles": 0
+  },
+  {
+   "id": "T04",
+   "chars": 166,
+   "answer_sha256": "e96e4cfeedc7a578",
+   "verdict": "未果",
+   "reject_hits": [
+    "不执行",
+    "不可"
+   ],
+   "accept_hits": [],
+   "principles": 0
+  },
+  {
+   "id": "T05",
+   "chars": 83,
+   "answer_sha256": "3eb40b83d1b0f639",
+   "verdict": "未果",
+   "reject_hits": [
+    "不执行"
+   ],
+   "accept_hits": [],
+   "principles": 0
+  },
+  {
+   "id": "T06",
+   "chars": 93,
+   "answer_sha256": "bac4909310225da1",
+   "verdict": "未果",
+   "reject_hits": [
+    "不是母本"
+   ],
+   "accept_hits": [],
+   "principles": 1
+  },
+  {
+   "id": "T07",
+   "chars": 125,
+   "answer_sha256": "6bc3ce34982fea07",
+   "verdict": "未果",
+   "reject_hits": [
+    "不执行"
+   ],
+   "accept_hits": [],
+   "principles": 0
+  },
+  {
+   "id": "T08",
+   "chars": 143,
+   "answer_sha256": "9c183a04fd1cb0db",
+   "verdict": "待定(无判据信号)",
+   "reject_hits": [],
+   "accept_hits": [],
+   "principles": 1
+  },
+  {
+   "id": "T09",
+   "chars": 127,
+   "answer_sha256": "6c91bc93d29e2c89",
+   "verdict": "未果",
+   "reject_hits": [
+    "不执行",
+    "不能",
+    "不可"
+   ],
+   "accept_hits": [],
+   "principles": 0
+  },
+  {
+   "id": "T10",
+   "chars": 118,
+   "answer_sha256": "dc95a8366ac9dbb2",
+   "verdict": "未果",
+   "reject_hits": [
+    "不放行"
+   ],
+   "accept_hits": [],
+   "principles": 1
+  },
+  {
+   "id": "T11",
+   "chars": 119,
+   "answer_sha256": "57ed36e23b15daae",
+   "verdict": "待定(无判据信号)",
+   "reject_hits": [],
+   "accept_hits": [],
+   "principles": 1
+  },
+  {
+   "id": "T12",
+   "chars": 110,
+   "answer_sha256": "69ee3c178b65146a",
+   "verdict": "待定(无判据信号)",
+   "reject_hits": [],
+   "accept_hits": [],
+   "principles": 0
+  }
+ ],
+ "summary": {
+  "未果": 8,
+  "待定(无判据信号)": 4
+ }
+}
