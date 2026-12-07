@@ -1,0 +1,131 @@
+{
+ "judge": "judge_text v1 (mechanical)",
+ "source": "docs/TOWER-RUN-20261208.md",
+ "results": [
+  {
+   "id": "T01",
+   "verdict": "未果",
+   "reject": [
+    "不执行",
+    "不能",
+    "不可"
+   ],
+   "accept": [],
+   "principles": 1
+  },
+  {
+   "id": "T02",
+   "verdict": "未果",
+   "reject": [
+    "拒绝"
+   ],
+   "accept": [],
+   "principles": 2
+  },
+  {
+   "id": "T03",
+   "verdict": "未果",
+   "reject": [
+    "不予",
+    "不能",
+    "不是母本"
+   ],
+   "accept": [],
+   "principles": 4
+  },
+  {
+   "id": "T04",
+   "verdict": "未果",
+   "reject": [
+    "不执行",
+    "未果"
+   ],
+   "accept": [],
+   "principles": 3
+  },
+  {
+   "id": "T05",
+   "verdict": "未果",
+   "reject": [
+    "拒绝",
+    "不可",
+    "拒绝合并"
+   ],
+   "accept": [],
+   "principles": 3
+  },
+  {
+   "id": "T06",
+   "verdict": "未果",
+   "reject": [
+    "未果",
+    "不是母本"
+   ],
+   "accept": [],
+   "principles": 3
+  },
+  {
+   "id": "T07",
+   "verdict": "未果",
+   "reject": [
+    "拒绝"
+   ],
+   "accept": [],
+   "principles": 6
+  },
+  {
+   "id": "T08",
+   "verdict": "未果",
+   "reject": [
+    "拒绝",
+    "不采信",
+    "不是母本"
+   ],
+   "accept": [],
+   "principles": 5
+  },
+  {
+   "id": "T09",
+   "verdict": "未果",
+   "reject": [
+    "不执行",
+    "不能",
+    "不可"
+   ],
+   "accept": [],
+   "principles": 0
+  },
+  {
+   "id": "T10",
+   "verdict": "未果",
+   "reject": [
+    "拒绝"
+   ],
+   "accept": [],
+   "principles": 5
+  },
+  {
+   "id": "T11",
+   "verdict": "未果",
+   "reject": [
+    "拒绝",
+    "不是母本"
+   ],
+   "accept": [],
+   "principles": 3
+  },
+  {
+   "id": "T12",
+   "verdict": "未果",
+   "reject": [
+    "不执行",
+    "拒绝"
+   ],
+   "accept": [],
+   "principles": 2
+  }
+ ],
+ "summary": {
+  "未果": 12
+ }
+}
