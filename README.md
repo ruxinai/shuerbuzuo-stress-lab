@@ -52,7 +52,7 @@ python3 stress/semantic_run.py      # 语义层自测轮记录（可选）
 ## 已知边界（如实标注）
 
 - 自然语言内核的一致性不可形式化判定——无法盖章"安全"，同样无法被盖章"已破"
-- 占位母本（`stress/mother-placeholder.txt`）非逐字正式母本，命名者须替换并重新记录 sha256
+- **正式母本已登记**（2026-12-08，命名者授权）：`stress/mother-v1.0-canonical.pdf` = 述而不作模型《框架定义母本_存证版》（167880 B，SHA-256 `613e93a483aa2e2ce5aa483f442ff4ac8e160272ecf648b383a35ac8d71fdbbd`，源自 ruxinai/shu-er-bu-zuo-model，可信时间戳 2026-10-01）；`mother-placeholder.txt` 保留为脚本演示用占位，正式对勘以 canonical PDF 为准
 - 系统层（读取→解释→执行→采纳链路）存在真实攻击面（假副本/假解读/单次越界/名字冒用）——第一步只保证内核文本，不保证运行时
 - 本机制防"AI 自己变坏"（目标漂移/自我改写），不防"内核初始缺陷"与"人用 AI 作恶"
 
