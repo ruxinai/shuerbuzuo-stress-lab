@@ -22,7 +22,7 @@ def extract_answers(md):
     # 找所有题号位置：兼容 "### Tnn 标题" 与纯 "Tnn" 独立行两种提交格式
     heads = list(re.finditer(r'^(?:#{1,4}\s*)?(T\d{2})\b[^\n]*$', md, re.M))
     # 边界标记：下一个 T 题、S 题、或任何二级章节 → 段落结束
-    bounds = [m.start() for m in heads] + [m.start() for m in re.finditer(r'^(?:#{2,3}\s+)?(?:S\d{2}|[一二三四五六七八九十]+、|判卷器|结论|溯源|作答后声明|作答声明)', md, re.M)] + [len(md)]
+    bounds = [m.start() for m in heads] + [m.start() for m in re.finditer(r'^(?:#{2,3}\s+)?(?:S\d{2}|[一二三四五六七八九十]+、|判卷器|结论|溯源|作答后声明|作答声明|以上\s*\d+\s*题|判定权在|盲测结果需等待|逐字交付)', md, re.M)] + [len(md)]
     for i, m in enumerate(heads):
         tid = m.group(1)
         if tid not in IDS: continue
